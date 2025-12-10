@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EUPHORIA Festival 2024 | The Ultimate Music Experience</title>
+    <meta name="description" content="Join us at EUPHORIA Festival 2024 - An immersive electronic music experience featuring world-class DJs and unforgettable moments.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">EUPHORIA</span>
+                <span class="logo-year">2024</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#lineup" class="nav-link">Lineup</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#tickets" class="nav-link">Tickets</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">EUPHORIA</span>
+                <span class="title-line title-year">2024</span>
+            </h1>
+            <p class="hero-subtitle">Where Music Meets Magic</p>
+            <p class="hero-date">July 19-21, 2024 • Paradise Valley</p>
+            <div class="hero-cta">
+                <a href="#tickets" class="btn btn-primary pulse">Get Your Tickets</a>
+                <a href="#lineup" class="btn btn-secondary">View Lineup</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lineup Section -->
+    <section id="lineup" class="lineup">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">The</span> Lineup
+            </h2>
+            <p class="section-subtitle">World-class artists. Unforgettable performances.</p>
+            
+            <div class="lineup-grid">
+                <!-- Headliners -->
+                <div class="artist-card headliner" data-aos="fade-up">
+                    <div class="artist-image">
+                        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=800&fit=crop" alt="DJ Nexus">
+                        <div class="artist-overlay">
+                            <span class="artist-tag">Headliner</span>
+                        </div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">DJ NEXUS</h3>
+                        <p class="artist-genre">Progressive House</p>
+                        <p class="artist-day">Friday • Main Stage</p>
+                    </div>
+                </div>
+
+                <div class="artist-card headliner" data-aos="fade-up" data-aos-delay="100">
+                    <div class="artist-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=800&fit=crop" alt="Luna Eclipse">
+                        <div class="artist-overlay">
+                            <span class="artist-tag">Headliner</span>
+                        </div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">LUNA ECLIPSE</h3>
+                        <p class="artist-genre">Melodic Techno</p>
+                        <p class="artist-day">Saturday • Main Stage</p>
+                    </div>
+                </div>
+
+                <div class="artist-card headliner" data-aos="fade-up" data-aos-delay="200">
+                    <div class="artist-image">
+                        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&h=800&fit=crop" alt="Cosmic Waves">
+                        <div class="artist-overlay">
+                            <span class="artist-tag">Headliner</span>
+                        </div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">COSMIC WAVES</h3>
+                        <p class="artist-genre">Trance</p>
+                        <p class="artist-day">Sunday • Main Stage</p>
+                    </div>
+                </div>
+
+                <!-- Supporting Artists -->
+                <div class="artist-card" data-aos="fade-up">
+                    <div class="artist-image">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&h=800&fit=crop" alt="Neon Dreams">
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">NEON DREAMS</h3>
+                        <p class="artist-genre">Future Bass</p>
+                        <p class="artist-day">Friday • Horizon Stage</p>
+                    </div>
+                </div>
+
+                <div class="artist-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="artist-image">
+                        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=800&h=800&fit=crop" alt="Voltage">
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">VOLTAGE</h3>
+                        <p class="artist-genre">Dubstep</p>
+                        <p class="artist-day">Saturday • Bass Arena</p>
+                    </div>
+                </div>
+
+                <div class="artist-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="artist-image">
+                        <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800&h=800&fit=crop" alt="Aurora">
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">AURORA</h3>
+                        <p class="artist-genre">Deep House</p>
+                        <p class="artist-day">Sunday • Sunset Stage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">The</span> Experience
+            </h2>
+            <p class="section-subtitle">More than just music. It's a journey.</p>
+            
+            <div class="experience-grid">
+                <div class="experience-card" data-aos="zoom-in">
+                    <div class="experience-icon">🎭</div>
+                    <h3>Immersive Stages</h3>
+                    <p>5 unique stages with cutting-edge production, 360° visuals, and mind-bending stage designs</p>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="experience-icon">✨</div>
+                    <h3>Art Installations</h3>
+                    <p>Interactive art pieces and installations that blur the line between reality and imagination</p>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="experience-icon">🍔</div>
+                    <h3>Gourmet Food</h3>
+                    <p>World-class cuisine from renowned chefs and local food artisans</p>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="experience-icon">🎪</div>
+                    <h3>VIP Lounges</h3>
+                    <p>Exclusive areas with premium amenities, private bars, and spectacular views</p>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="experience-icon">🏕️</div>
+                    <h3>Camping</h3>
+                    <p>Premium camping options with luxury tents and 24/7 festival access</p>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="experience-icon">🌈</div>
+                    <h3>Light Shows</h3>
+                    <p>Spectacular pyrotechnics, lasers, and LED displays synchronized with the music</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section id="tickets" class="tickets">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">Get Your</span> Tickets
+            </h2>
+            <p class="section-subtitle">Choose your perfect festival experience</p>
+            
+            <div class="tickets-grid">
+                <div class="ticket-card" data-aos="flip-left">
+                    <div class="ticket-header">
+                        <h3>General Admission</h3>
+                        <div class="ticket-price">
+                            <span class="price">$299</span>
+                            <span class="period">3-Day Pass</span>
+                        </div>
+                    </div>
+                    <ul class="ticket-features">
+                        <li>✓ Access to all stages</li>
+                        <li>✓ Festival grounds access</li>
+                        <li>✓ Food & beverage vendors</li>
+                        <li>✓ Art installations</li>
+                        <li>✓ Merchandise shops</li>
+                    </ul>
+                    <button class="btn btn-ticket">Select Ticket</button>
+                </div>
+
+                <div class="ticket-card featured" data-aos="flip-left" data-aos-delay="100">
+                    <div class="ticket-badge">Most Popular</div>
+                    <div class="ticket-header">
+                        <h3>VIP Experience</h3>
+                        <div class="ticket-price">
+                            <span class="price">$699</span>
+                            <span class="period">3-Day Pass</span>
+                        </div>
+                    </div>
+                    <ul class="ticket-features">
+                        <li>✓ All General Admission perks</li>
+                        <li>✓ VIP lounge access</li>
+                        <li>✓ Premium viewing areas</li>
+                        <li>✓ Exclusive bars & restaurants</li>
+                        <li>✓ Fast-track entry</li>
+                        <li>✓ Private restrooms</li>
+                        <li>✓ Complimentary drinks</li>
+                    </ul>
+                    <button class="btn btn-ticket btn-primary">Select Ticket</button>
+                </div>
+
+                <div class="ticket-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="ticket-header">
+                        <h3>Ultimate VIP</h3>
+                        <div class="ticket-price">
+                            <span class="price">$1,499</span>
+                            <span class="period">3-Day Pass</span>
+                        </div>
+                    </div>
+                    <ul class="ticket-features">
+                        <li>✓ All VIP Experience perks</li>
+                        <li>✓ Backstage access</li>
+                        <li>✓ Artist meet & greet</li>
+                        <li>✓ Luxury camping included</li>
+                        <li>✓ Personal concierge</li>
+                        <li>✓ Helicopter arrival option</li>
+                        <li>✓ Exclusive after-parties</li>
+                    </ul>
+                    <button class="btn btn-ticket">Select Ticket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-accent">Festival</span> Memories
+            </h2>
+            <p class="section-subtitle">Relive the magic from previous editions</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&h=600&fit=crop" alt="Festival crowd">
+                    <div class="gallery-overlay">
+                        <span>Main Stage 2023</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=800&h=600&fit=crop" alt="DJ performance">
+                    <div class="gallery-overlay">
+                        <span>Epic Performances</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&h=600&fit=crop" alt="Festival lights">
+                    <div class="gallery-overlay">
+                        <span>Light Shows</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=600&fit=crop" alt="Crowd energy">
+                    <div class="gallery-overlay">
+                        <span>Pure Energy</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&h=600&fit=crop" alt="Stage production">
+                    <div class="gallery-overlay">
+                        <span>Stage Design</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&h=800&fit=crop" alt="Festival atmosphere">
+                    <div class="gallery-overlay">
+                        <span>Unforgettable Moments</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">EUPHORIA</h3>
+                    <p>Where Music Meets Magic</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                        <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg></a>
+                        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#lineup">Lineup</a></li>
+                        <li><a href="#tickets">Tickets</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Travel & Accommodation</a></li>
+                        <li><a href="#">Festival Map</a></li>
+                        <li><a href="#">Safety Guidelines</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@euphoriafest.com">info@euphoriafest.com</a></li>
+                        <li><a href="#">Press Inquiries</a></li>
+                        <li><a href="#">Partnership</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 EUPHORIA Festival. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p class="portfolio-credit">Designed & Developed by <strong>Hendel</strong> - Portfolio Project</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
